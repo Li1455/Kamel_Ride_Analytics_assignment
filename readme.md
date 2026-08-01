@@ -4,8 +4,6 @@ We have successfully built and verified the event collection ingestion pipeline 
 
 ---
 
-## 🛠️ What We Built
-
 ### 1. Ingestion Pipeline & Server (`src/backend/`)
 - [server.ts](file:///C:/Users/llokl/.gemini/antigravity/scratch/kamel-analytics/src/backend/server.ts): Set up an Express HTTP server coupled with a Node-native WebSocket (`ws`) server sharing the same port (`5000`). Handles REST routing and pushes updates.
 - [pipeline.ts](file:///C:/Users/llokl/.gemini/antigravity/scratch/kamel-analytics/src/backend/pipeline.ts): Implements an **in-memory buffer queue** to decouple request acceptance from event processing (simulating production systems like Kafka). Uses Zod for schema validation. Automatically computes key metrics like active rides, camel hydration levels, events-per-second, and total revenue.
